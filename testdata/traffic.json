@@ -1,0 +1,83 @@
+[
+    {
+        "port": 1,
+        "link": "2.5G",
+        "txG": "0xd6a",
+        "txB": "0x0",
+        "rxG": "0x1344",
+        "rxB": "0x0",
+        "macs": "0x7"
+    },
+    {
+        "port": 2,
+        "link": "1000M",
+        "txG": "0x4b4",
+        "txB": "0x0",
+        "rxG": "0x41d",
+        "rxB": "0x0",
+        "macs": "0x1"
+    },
+    {
+        "port": 3,
+        "link": "100M",
+        "txG": "0x5c6",
+        "txB": "0x0",
+        "rxG": "0x2da",
+        "rxB": "0x0",
+        "macs": "0x1"
+    },
+    {
+        "port": 4,
+        "link": "DOWN",
+        "txG": "0x0",
+        "txB": "0x0",
+        "rxG": "0x0",
+        "rxB": "0x0",
+        "macs": "0x0"
+    },
+    {
+        "port": 5,
+        "link": "DOWN",
+        "txG": "0x0",
+        "txB": "0x0",
+        "rxG": "0x0",
+        "rxB": "0x0",
+        "macs": "0x0"
+    },
+    {
+        "port": 6,
+        "link": "DOWN",
+        "txG": "0x0",
+        "txB": "0x0",
+        "rxG": "0x0",
+        "rxB": "0x0",
+        "macs": "0x0"
+    },
+    {
+        "port": 7,
+        "link": "DOWN",
+        "txG": "0x0",
+        "txB": "0x0",
+        "rxG": "0x0",
+        "rxB": "0x0",
+        "macs": "0x0"
+    },
+    {
+        "port": 8,
+        "link": "DOWN",
+        "txG": "0x0",
+        "txB": "0x0",
+        "rxG": "0x0",
+        "rxB": "0x0",
+        "macs": "0x0"
+    },
+    {
+        "port": 9,
+        "link": "DOWN",
+        "txG": "0x0",
+        "txB": "0x0",
+        "rxG": "0x0",
+        "rxB": "0x0",
+        "macs": "0x0"
+    }
+]

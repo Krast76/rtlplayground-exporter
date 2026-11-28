@@ -1,0 +1,6 @@
+/rtlplayground-exporter
+/dist/
+*.test
+*.out
+.env
+password.txt
