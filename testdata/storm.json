@@ -1,0 +1,209 @@
+[
+    {
+        "port": 1,
+        "bcast": {
+            "enabled": false,
+            "unit": "kbit/s",
+            "rate": "0x000000"
+        },
+        "mcast": {
+            "enabled": false,
+            "unit": "kbit/s",
+            "rate": "0x000000"
+        },
+        "ucast": {
+            "enabled": false,
+            "unit": "kbit/s",
+            "rate": "0x000000"
+        },
+        "umcast": {
+            "enabled": false,
+            "unit": "kbit/s",
+            "rate": "0x000000"
+        }
+    },
+    {
+        "port": 2,
+        "bcast": {
+            "enabled": false,
+            "unit": "kbit/s",
+            "rate": "0x000000"
+        },
+        "mcast": {
+            "enabled": false,
+            "unit": "kbit/s",
+            "rate": "0x000000"
+        },
+        "ucast": {
+            "enabled": false,
+            "unit": "kbit/s",
+            "rate": "0x000000"
+        },
+        "umcast": {
+            "enabled": false,
+            "unit": "kbit/s",
+            "rate": "0x000000"
+        }
+    },
+    {
+        "port": 3,
+        "bcast": {
+            "enabled": false,
+            "unit": "kbit/s",
+            "rate": "0x000000"
+        },
+        "mcast": {
+            "enabled": false,
+            "unit": "kbit/s",
+            "rate": "0x000000"
+        },
+        "ucast": {
+            "enabled": false,
+            "unit": "kbit/s",
+            "rate": "0x000000"
+        },
+        "umcast": {
+            "enabled": false,
+            "unit": "kbit/s",
+            "rate": "0x000000"
+        }
+    },
+    {
+        "port": 4,
+        "bcast": {
+            "enabled": false,
+            "unit": "kbit/s",
+            "rate": "0x000000"
+        },
+        "mcast": {
+            "enabled": false,
+            "unit": "kbit/s",
+            "rate": "0x000000"
+        },
+        "ucast": {
+            "enabled": false,
+            "unit": "kbit/s",
+            "rate": "0x000000"
+        },
+        "umcast": {
+            "enabled": false,
+            "unit": "kbit/s",
+            "rate": "0x000000"
+        }
+    },
+    {
+        "port": 5,
+        "bcast": {
+            "enabled": false,
+            "unit": "kbit/s",
+            "rate": "0x000000"
+        },
+        "mcast": {
+            "enabled": false,
+            "unit": "kbit/s",
+            "rate": "0x000000"
+        },
+        "ucast": {
+            "enabled": false,
+            "unit": "kbit/s",
+            "rate": "0x000000"
+        },
+        "umcast": {
+            "enabled": false,
+            "unit": "kbit/s",
+            "rate": "0x000000"
+        }
+    },
+    {
+        "port": 6,
+        "bcast": {
+            "enabled": false,
+            "unit": "kbit/s",
+            "rate": "0x000000"
+        },
+        "mcast": {
+            "enabled": false,
+            "unit": "kbit/s",
+            "rate": "0x000000"
+        },
+        "ucast": {
+            "enabled": false,
+            "unit": "kbit/s",
+            "rate": "0x000000"
+        },
+        "umcast": {
+            "enabled": false,
+            "unit": "kbit/s",
+            "rate": "0x000000"
+        }
+    },
+    {
+        "port": 7,
+        "bcast": {
+            "enabled": false,
+            "unit": "kbit/s",
+            "rate": "0x000000"
+        },
+        "mcast": {
+            "enabled": false,
+            "unit": "kbit/s",
+            "rate": "0x000000"
+        },
+        "ucast": {
+            "enabled": false,
+            "unit": "kbit/s",
+            "rate": "0x000000"
+        },
+        "umcast": {
+            "enabled": false,
+            "unit": "kbit/s",
+            "rate": "0x000000"
+        }
+    },
+    {
+        "port": 8,
+        "bcast": {
+            "enabled": false,
+            "unit": "kbit/s",
+            "rate": "0x000000"
+        },
+        "mcast": {
+            "enabled": false,
+            "unit": "kbit/s",
+            "rate": "0x000000"
+        },
+        "ucast": {
+            "enabled": false,
+            "unit": "kbit/s",
+            "rate": "0x000000"
+        },
+        "umcast": {
+            "enabled": false,
+            "unit": "kbit/s",
+            "rate": "0x000000"
+        }
+    },
+    {
+        "port": 9,
+        "bcast": {
+            "enabled": false,
+            "unit": "kbit/s",
+            "rate": "0x000000"
+        },
+        "mcast": {
+            "enabled": false,
+            "unit": "kbit/s",
+            "rate": "0x000000"
+        },
+        "ucast": {
+            "enabled": false,
+            "unit": "kbit/s",
+            "rate": "0x000000"
+        },
+        "umcast": {
+            "enabled": false,
+            "unit": "kbit/s",
+            "rate": "0x000000"
+        }
+    }
+]

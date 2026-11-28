@@ -1,0 +1,6 @@
+{
+    "enabled": false,
+    "mirrorPort": 1,
+    "mirror_rx": [],
+    "mirror_tx": []
+}

@@ -1,0 +1,98 @@
+[
+    {
+        "port": 1,
+        "isSFP": false,
+        "advertised": [
+            "2.5G",
+            "1G",
+            "100M"
+        ],
+        "linkPartner": [
+            "2.5G",
+            "1G",
+            "100M"
+        ],
+        "active": true
+    },
+    {
+        "port": 2,
+        "isSFP": false,
+        "advertised": [
+            "2.5G",
+            "1G",
+            "100M"
+        ],
+        "linkPartner": [],
+        "active": false
+    },
+    {
+        "port": 3,
+        "isSFP": false,
+        "advertised": [
+            "2.5G",
+            "1G",
+            "100M"
+        ],
+        "linkPartner": [],
+        "active": false
+    },
+    {
+        "port": 4,
+        "isSFP": false,
+        "advertised": [
+            "2.5G",
+            "1G",
+            "100M"
+        ],
+        "linkPartner": [],
+        "active": false
+    },
+    {
+        "port": 5,
+        "isSFP": false,
+        "advertised": [
+            "2.5G",
+            "1G",
+            "100M"
+        ],
+        "linkPartner": [],
+        "active": false
+    },
+    {
+        "port": 6,
+        "isSFP": false,
+        "advertised": [
+            "2.5G",
+            "1G",
+            "100M"
+        ],
+        "linkPartner": [],
+        "active": false
+    },
+    {
+        "port": 7,
+        "isSFP": false,
+        "advertised": [
+            "2.5G",
+            "1G",
+            "100M"
+        ],
+        "linkPartner": [],
+        "active": false
+    },
+    {
+        "port": 8,
+        "isSFP": false,
+        "advertised": [
+            "2.5G",
+            "1G",
+            "100M"
+        ],
+        "linkPartner": [],
+        "active": false
+    },
+    {
+        "port": 9,
+        "isSFP": true
+    }
+]

@@ -1,0 +1,50 @@
+{
+    "on": false,
+    "portStatus": [
+        {
+            "port": 1,
+            "name": "",
+            "permitted": true
+        },
+        {
+            "port": 2,
+            "name": "",
+            "permitted": true
+        },
+        {
+            "port": 3,
+            "name": "",
+            "permitted": true
+        },
+        {
+            "port": 4,
+            "name": "",
+            "permitted": true
+        },
+        {
+            "port": 5,
+            "name": "",
+            "permitted": true
+        },
+        {
+            "port": 6,
+            "name": "",
+            "permitted": true
+        },
+        {
+            "port": 7,
+            "name": "",
+            "permitted": true
+        },
+        {
+            "port": 8,
+            "name": "",
+            "permitted": true
+        },
+        {
+            "port": 9,
+            "name": "",
+            "permitted": true
+        }
+    ]
+}
